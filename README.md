@@ -1,15 +1,20 @@
-# The Excuse You Blurt Out After Wiping Production
+# The Backup That Wasn't
 
-[![bounty](https://make.fun/badge/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae)
-[![rank](https://make.fun/badge/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae/Nghyuu/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae-entry/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae)
-[![reward](https://make.fun/badge/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae/Nghyuu/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae-entry/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae)
+[![Bounty](https://make.fun/badge/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae)
+[![Rank](https://make.fun/badge/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae/Nghyuu/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae-entry/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae)
+[![Reward](https://make.fun/badge/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae/Nghyuu/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae-entry/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae)
 
-A make.fun bounty entry. The program writes one original line — the excuse a
-developer blurts out the instant the production database is gone — to
-`/output/entry.txt`.
+Entry 2 for [The Excuse You Blurt Out After Wiping Production](https://make.fun/bounty/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae) on make.fun.
 
-Run it with Node 22:
+The program writes one line — the excuse a developer blurts out in the first
+second after deleting the production database — to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+
+> Don't panic, the backup job ran every night. It just backed up the database onto the database.
+
+## Run
 
 ```sh
-MAKEFUN_OUTPUT_DIR=/output node main.ts
+MAKEFUN_OUTPUT_DIR=/tmp/out node main.ts
 ```
+
+Requires Node 22.18 or later.
